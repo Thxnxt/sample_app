@@ -1,3 +1,3 @@
-# Sample-app
+# Sample_app
 
 DevNet Associate
